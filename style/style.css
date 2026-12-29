@@ -12,20 +12,14 @@ body {
 }
 
 /* Подключение шрифта */
-@font-face {
-    font-family: 'Monaspace Krypton';
-    src: url('./fonts/MonaspaceKrypton-ExtraBoldItalic.otf') format('opentype');
-    font-weight: 400;
-    font-style: normal;
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
-@font-face {
-    font-family: 'Monaspace Krypton';
-    src: url('./fonts/MonaspaceKrypton-ExtraBoldItalic.otf') format('opentype');
-    font-weight: 700;
-    font-style: normal;
-}
+
 
 *, *::before, *::after {
-    font-family: 'Monaspace Krypton', monospace !important;
+    font-family: "Press Start 2P", system-ui !important;
 }
